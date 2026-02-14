@@ -5,6 +5,7 @@ A basic mod that adds a search bar to the Unlocks menu, allowing you to quickly 
 ## Features
 
 - **Easily Filter Unlocks** - Search for keywords to only display unlocks that match your criteria
+    - Currently only filters on Items
 
 ## Installation
 
