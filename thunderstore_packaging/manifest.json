@@ -1,0 +1,9 @@
+{
+    "name": "UnlocksSearch",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/ZeusesNeckMeat/UnlocksSearch",
+    "description": "Adds a search bar to the Unlocks screen for filtering on keywords.",
+    "dependencies": [
+        "BepInEx-BepInExPack_IL2CPP-6.0.733"
+    ]
+}
